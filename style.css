@@ -1,0 +1,113 @@
+body {
+    background-image: url(/back.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    color: rgb(8, 5, 90);
+    margin-left: 50px;
+}
+
+.flex1 {
+    display: flex;
+    gap: 55%
+}
+
+.flex2 li {
+    display: inline;
+    padding-left: 20px;
+    font-weight: bold;
+    font-family: sans-serif;
+    font-size: 13px;
+}
+
+.log {
+    font-family: sans-serif;
+    font-weight: 800;
+}
+
+.but {
+    background-color: transparent;
+    border: 2px solid rgb(8, 5, 90);
+    color: rgb(8, 5, 90);
+    font-weight: bold;
+    font-family: sans-serif;
+    font-size: 12px;
+    padding: 5px 15px;
+    border-radius: 3px;
+}
+
+.main {
+    justify-self: center;
+    background-color: rgba(147, 166, 159, 0.842);
+    width: 320px;
+    padding-left: 40px;
+    margin-top: 30px;
+    padding-bottom: 30px;
+    border-radius: 13px;
+    font-family: sans-serif;
+}
+
+.cancel {
+    background-color: black;
+    color: white;
+    width: 20px;
+    padding: 5px;
+    text-align: center;
+    border-radius: 0px 13px;
+    margin-left: 290px;
+    margin-top: 0px;
+}
+
+.main_log {
+    text-align: center;
+    font-weight: 800;
+    font-family: sans-serif;
+}
+
+label {
+    font-size: 13px;
+}
+
+.put {
+    background: transparent;
+    border: none;
+    border-bottom: 1.5px solid black;
+    width: 85%;
+    margin-bottom: 20px;
+}
+
+.join {
+    display: flex;
+    gap: 70px;
+    margin-top: -10px;
+    margin-left: -5px;
+}
+
+.for {
+    margin-top: 4px;
+    font-size: 12.5px;
+    cursor: pointer;
+}
+
+.butt {
+    background-color: black;
+    color: rgb(179, 212, 188);
+    border: none;
+    border-radius: 5px;
+    width: 85%;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.acc {
+    font-size: 13px;
+    text-align: center;
+    margin-right: 40px;
+    cursor: pointer;
+}
+
+.reg {
+    font-weight: bold;
+    text-decoration: underline;
+    cursor: pointer;
+}
